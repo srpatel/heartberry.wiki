@@ -17,7 +17,11 @@ The games should be:
 
 ### Developing
 
-My recommendation for making suitable games is Love2d. You'll be able to develop on your machine, and rest assured it will run the same on the raspberry pi. I've made an example game which can be pillaged for parts: https://github.com/srpatel/heartberry-pong
+My recommendation for making suitable games is Love2d. You'll be able to develop on your machine and it will run the same on the raspberry pi. 
+
+Examples:
+* Pong: https://github.com/srpatel/heartberry-pong
+* Test: https://github.com/srpatel/heartberry-test-game
 
 The "game folder" should contain `game.json` plus any executables/assets required to run the game. This is the folder which will be uploaded to the pi.
 
@@ -26,6 +30,7 @@ The "game folder" should contain `game.json` plus any executables/assets require
 At the top-left, you must have a `game.json` file which tells the launcher important information.
 
 * name - display name of the game
+* author - creator's name
 * description - short description of the game (one sentence)
 * exec - what command should be executed to run the game, assuming the game folder itself as the working directory
 * thumbnail - a png image of dimensions 700 × 500 (path relative to the game folder)
@@ -35,6 +40,7 @@ Example:
 ```json
 {
   "name": "Pong",
+  "author": "sunil",
   "description": "A simple Pong game.",
   "exec": "love .",
   "thumbnail": "thumbnail.png"
