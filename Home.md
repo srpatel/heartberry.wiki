@@ -2,7 +2,7 @@ Heartberry is a simple games launcher running on a raspberry pi in my living roo
 
 <img width="346" height="213" alt="image" src="https://github.com/user-attachments/assets/6de94565-87de-48d6-81d9-a7ddcf69c980" />
 
-In the past, me and some friends did a game jam (called 4pxbcgj) where we created some couch multiplayer games over a weekend, and played them all at the end. Sadly, most of these games are lost to time. I want to run some similar game jams again... but this time keep all the games on my raspberry pi so we can keep playing them.
+In the past, me and some friends did a game jam (called 4pxbcgj) where we created some couch multiplayer games over a weekend, and played them all at the end. Sadly, most of these games are lost to time. I want to make some similar games again... but this time keep all the games on my raspberry pi so we can keep playing them.
 
 ## Philosophy
 
