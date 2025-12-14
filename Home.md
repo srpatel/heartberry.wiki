@@ -11,9 +11,8 @@ The games should be:
 * Simple
 * Playable by 2-4 players
 * Be compatible with Xbox 360 controllers (no mouse/keyboard)
-* Lightweight
-* Full screen
-* Able to run at any screen size (I'm running at a resolution of 1440 x 900)
+* Lightweight (under 50MB)
+* Full screen and able to run at any screen size (aim for a resolution of 1440 x 900)
 
 ### Developing
 
@@ -22,8 +21,6 @@ My recommendation for making suitable games is Love2d. You'll be able to develop
 Examples:
 * Pong: https://github.com/srpatel/heartberry-pong
 * Test: https://github.com/srpatel/heartberry-test-game
-
-The "game folder" should contain `game.json` plus any executables/assets required to run the game. This is the folder which will be uploaded to the pi.
 
 #### game.json
 
@@ -47,6 +44,22 @@ Example:
 }
 ```
 
-### Uploading
+#### Suspending
 
-Once you have a game that's ready to play it can be uploaded... TODO
+The guide button (the one with the xbox logo) shouldn't be used by your game, it is reserved for returning to the game launcher.
+
+When it is pressed, the game is suspended and can be resumed from the launcher.
+
+The game won't keep running, but on resume the `update()` method will be called with a large time delta, potentially causing unusual effects.
+
+To mitigate against this, you can:
+* impose a limit on dt in the update method
+* add special logic to handle suspend and resume
+
+### Uploading to console
+
+You should keep your game in a git repo and give access to:
+* my user account (srpatel) if it's on GitHub
+* the heartberry's public ssh key otherwise
+
+I will then add the game to the console. Once it's there, the console itself will take care of updating the games via git. Try not to make the repos too big!
