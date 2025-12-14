@@ -4,7 +4,7 @@ Heartberry is a simple games launcher running on a raspberry pi in my living roo
 
 In the past, me and some friends did a game jam (called 4pxbcgj) where we created some couch multiplayer games over a weekend, and played them all at the end. Sadly, most of these games are lost to time. I want to run some similar game jams again... but this time keep all the games on my raspberry pi so we can keep playing them.
 
-### Philosophy
+## Philosophy
 
 The games should be:
 
@@ -14,7 +14,7 @@ The games should be:
 * Lightweight (under 50MB)
 * Full screen and able to run at any screen size (aim for a resolution of 1440 x 900)
 
-### Developing
+## Developing
 
 My recommendation for making suitable games is Love2d. You'll be able to develop on your machine and it will run the same on the raspberry pi. 
 
@@ -22,7 +22,7 @@ Examples:
 * Pong: https://github.com/srpatel/heartberry-pong
 * Test: https://github.com/srpatel/heartberry-test-game
 
-#### game.json
+### game.json
 
 At the top-left, you must have a `game.json` file which tells the launcher important information.
 
@@ -44,7 +44,13 @@ Example:
 }
 ```
 
-#### Suspending
+### Controllers
+
+If you are using love2d, you can use the [Gamepad interface](https://love2d.org/wiki/GamepadButton) which attempts to map any controller to the Xbox 360 buttons. This means you can test the game at home with another controller, and expect similar behaviour with Xbox 360 controllers.
+
+I can't find a good virtual controller emulator, so if you have no controllers at all I recommend getting one!
+
+### Suspending
 
 The guide button (the one with the xbox logo) shouldn't be used by your game, it is reserved for returning to the game launcher.
 
@@ -56,7 +62,7 @@ To mitigate against this, you can:
 * impose a limit on dt in the update method
 * add special logic to handle suspend and resume
 
-### Uploading to console
+## Uploading to console
 
 You should keep your game in a git repo and give access to:
 * my user account (srpatel) if it's on GitHub
