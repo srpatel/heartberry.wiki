@@ -62,6 +62,14 @@ To mitigate against this, you can:
 * impose a limit on dt in the update method
 * add special logic to handle suspend and resume
 
+## Ideas
+
+Simple is best! If you want to make a game, but don't know what to make... how about taking a pre-existing game and adding a twist to it?
+
+- remaking one of the [slime sports games](https://oneslime.net/) from the 2000s
+- multiplayer snake and/or tron
+- multiplayer tetris-like
+
 ## Uploading to console
 
 You should keep your game in a git repo and give access to:
