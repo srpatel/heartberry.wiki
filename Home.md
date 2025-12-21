@@ -27,7 +27,8 @@ Examples:
 At the top-left, you must have a `game.json` file which tells the launcher important information.
 
 * name - display name of the game
-* author - creator's name
+* version - used to check if the game has updated or not
+* author - your name
 * description - short description of the game (one sentence)
 * exec - what command should be executed to run the game, assuming the game folder itself as the working directory
 * thumbnail - a png image of dimensions 700 × 500 (path relative to the game folder)
@@ -37,6 +38,7 @@ Example:
 ```json
 {
   "name": "Pong",
+  "version": "1.0.0",
   "author": "sunil",
   "description": "A simple Pong game.",
   "exec": "love .",
