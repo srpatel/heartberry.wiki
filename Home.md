@@ -80,7 +80,6 @@ function love.load(arg)
     ...
 end
 ```
-- in love.load, `if #arg > 1 and arg`
 
 ## Ideas
 
