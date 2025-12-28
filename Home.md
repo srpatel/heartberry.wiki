@@ -64,6 +64,24 @@ To mitigate against this, you can:
 * impose a limit on dt in the update method
 * add special logic to handle suspend and resume
 
+### Runtime configurations
+
+If you want your game to behave differently on the console than on your computer, then you can add runtime arguments to the exec param of the json.
+
+For example, if you want the game to run fullscreen on the pi (but in a window locally), in the json put `"exec": "love . --heartberry"`
+
+And then:
+```
+function love.load(arg)
+    if #arg > 0 and arg[1] == '--heartberry' then
+        love.window.setFullscreen(true)
+        love.mouse.setVisible(false)
+    end
+    ...
+end
+```
+- in love.load, `if #arg > 1 and arg`
+
 ## Ideas
 
 Simple is best! If you want to make a game, but don't know what to make... how about taking a pre-existing game and adding a twist to it?
