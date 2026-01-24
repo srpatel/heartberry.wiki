@@ -81,6 +81,8 @@ function love.load(arg)
 end
 ```
 
+There is love installed on the console, so you can just put "love" in the exec value. However, if you need to be sure of the version of love used then either love needs to be bundled with the game when distributed to the console, or put details of the version of love needed in a README file and I'll download the specific version.
+
 ## Ideas
 
 Simple is best! If you want to make a game, but don't know what to make... how about taking a pre-existing game and adding a twist to it?
